@@ -10,7 +10,7 @@ Python 3.10+
 
 Pygame
 
-Librerías estándar de Python: argparse, time, heapq, etc.
+Librerías estándar de Python:  time, heapq, etc.
 
 🚀 Funcionalidades
 
